@@ -1,4 +1,4 @@
-package main
+package ratelimiter
 
 import (
 	"context"
@@ -6,6 +6,7 @@ import (
 	"time"
 
 	"github.com/redis/go-redis/v9"
+	"github.com/sinabyr/redis-learning/internal"
 )
 
 const (
@@ -68,11 +69,9 @@ func main() {
 	ctx := context.Background()
 
 	// 1. Connect to Redis
-	rdb := redis.NewClient(&redis.Options{
-		Addr: "localhost:6379",
-	})
+	client := internal.NewRedisClient()
 
-	limiter := &RateLimiter{client: rdb}
+	limiter := &RateLimiter{client: client}
 
 	// 2. Simulate 15 requests for "user_1"
 	userID := "user_1"
