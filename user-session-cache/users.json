@@ -1,0 +1,30 @@
+{
+	"users": [
+		{ 
+			"id": "1", 
+			"name": "John Doe", 
+			"permissions": ["users:read", "users:write", "posts:read", "posts:archive"] 
+		},
+		{ 
+			"id": "2", 
+			"name": "Jane Smith", 
+			"permissions": ["users:read", "users:write", "users:delete", "posts:read", "posts:write", "posts:delete"] 
+		},
+		{ 
+			"id": "3", 
+			"name": "Mike Ross", 
+			"permissions": ["users:read", "posts:read"] 
+		},
+		{ 
+			"id": "4", 
+			"name": "Sarah Connor", 
+			"permissions": ["posts:read", "posts:write", "posts:archive"] 
+		},
+		{ 
+			"id": "5", 
+			"name": "Alex Chen", 
+			"permissions": ["users:read", "users:write", "settings:read", "settings:write"] 
+		}
+	]
+}
+
